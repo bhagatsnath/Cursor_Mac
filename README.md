@@ -1,1 +1,1 @@
-Apple Watch/iPhone App designed to provide a user interface that coordinates with the Mac app to deliver cursor control on the Mac. The secure file contains a sample 256-bit key that is recommended to be changed to ensure secure encryption
+The Mac App receives encrypted instructions from the Apple Watch/iPhone App to execute functions for Device Cursor Control. The secure file contains a sample 256-bit key that is recommended to be changed to ensure secure encryption.
