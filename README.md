@@ -1,2 +1,1 @@
-# Cursor_Mac
-
+Apple Watch/iPhone App designed to provide a user interface that coordinates with the Mac app to deliver cursor control on the Mac. The secure file contains a sample 256-bit key that is recommended to be changed to ensure secure encryption
